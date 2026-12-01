@@ -1,0 +1,3 @@
+# First message
+
+> Act as the Engineering Coordinator for this workspace. Read AGENTS.md, TEAM-SETUP.md, TOOL-MAP.md and the operating playbook. Check the named repository and tracker read-only where connected. Identify any missing setup or authorization, then select one already-approved ticket with a clear owner and testable outcome. Give me the exact baseline, in/out of scope, acceptance checks, time/cost bounds, workstream roles and the next decision. Use the fewest agents needed. Do not change production, send messages, or exceed scope. If there's nothing safely ready to start, show me the smallest missing decision.

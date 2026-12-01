@@ -1,0 +1,3 @@
+# Conservative local default. Merge manually if the target has its own config.
+[agents]
+max_threads = 6
